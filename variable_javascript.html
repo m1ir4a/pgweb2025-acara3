@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Javascript</title>
+</head>
+
+<body>
+    <h4 id="hasilpenjumlahan"></h4>
+    <h4 id="hasilpengurangan"></h4>
+    <h4 id="hasilperkalian"></h4>
+    <h4 id="hasilpembagian"></h4>
+
+
+    <script>
+        //Variable string
+        var nama = "Mira";
+
+        //Variable number/angka
+        var umur = 20;
+
+        //variable boolean/true-false
+        var jumbo = false;
+
+        //variable array/daftar
+        var buah = ["mangga", "pisang", "apel"]
+
+        var urutan_angka = [1, 2, 3, 4, 5];
+
+        console.log(
+            "Nama:" + nama +
+            ",Umur:" + umur +
+            ",Jumbo:" + jumbo +
+            ",Buah:" + buah[1]
+        );
+
+        //aritmatika +-*/
+        var a = 100;
+        var b = 123;
+
+        //penjumlahan
+        var jumlah = a + b;
+        var hasiljumlah = "Jumlah dari " + a + " dan " + b + " adalah " + jumlah;
+        console.log(hasiljumlah);
+
+        //menampilkan hasil penjumlahan ke layar 
+        document.getElementById("hasilpenjumlahan").innerHTML = hasiljumlah;
+
+
+        //pengurangan
+        var kurang = a - b
+        var hasilkurang = "Pengurangan dari " + a + " dan " + b + " adalah " + kurang;
+        console.log(hasilkurang);
+
+        document.getElementById("hasilpengurangan").innerHTML = hasilkurang;
+
+        //perkalian
+        var kali = a * b
+        var hasilkali = "Perkalian dari " + a + " dan " + b + " adalah " + kali;
+        console.log(hasilkali);
+
+        document.getElementById("hasilperkalian").innerHTML = hasilkali;
+
+        //pembagian
+        var bagi = a / b
+        var hasilbagi = "Pembagian dari " + a + " dan " + b + " adalah " + bagi;
+        console.log(hasilbagi);
+
+        document.getElementById("hasilpembagian").innerHTML = hasilbagi;
+
+
+
+    </script>
+</body>
+
+</html>
